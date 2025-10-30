@@ -3,12 +3,12 @@
 public class Ascend {
 	public static void main(String[] args) {
 		int lim = Integer.parseInt(args[0]);
-		// gettinf 3 ramdom numbers
+		//קבלה של שלושה מספרים רנדומלים בתוך הגבול שנקלט מהמשתמש
 		int a = (int)(Math.random() * lim);
 		int b = (int)(Math.random() * lim);
 		int c = (int)(Math.random() * lim);
 		System.out.println( a + " " + b + " " + c );
-		//finding the min and the max and calculating the mid one
+		//מציאת המינימום והמקשימום באמצעות הפונקציות ואז חישוב האיבר האמצעי
 		int min = Math.min(a, Math.min(b,c));
 		int max = Math.max(a, Math.max(b,c));
 		int mid = a + b + c - min - max;

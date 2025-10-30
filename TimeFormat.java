@@ -12,15 +12,27 @@ public class TimeFormat {
 		int hours = Integer.parseInt("" + args[0].charAt(0) + args[0].charAt(1));
 		// Does the same with the minutes part of the input.
 		int minutes = Integer.parseInt("" + args[0].charAt(3) + args[0].charAt(4));
-		// seting the time as am or pm
+		// seting an extra string in case that the number that they give us is one digit number
+		String addIntegerMinutes= "";
+		// בדיקה של הקלט של השעות ולפי זה נקבע את זה בוקר או ערב
 		String time = "AM";
 		if (hours >= 12) {
 			time = "PM";
 		}
-		// changing the hours to be between 0 to 12
-		hours = hours % 12; 
-		String minutesDoubleDigit = String.format("%02d", minutes);
-        System.out.println(hours + ":" + minutesDoubleDigit + " " + time);
+		// במידה והשעה היא מעל 12 צריך לשנות ולהחזיר את זה לטווח בין 0-12
+		int correctHour = hours;
+		if (hours > 12) {
+			correctHour = hours - 12;
+		} 
+		// מטפלים באפס כיון שלא נרצה שהקוד יציג אותו כשני ספרות או כ12
+		if (hours == 0) {
+			correctHour = 0;
+		}
+		// במידה והדקות הם ספרה אחת כלומר מתחת ל10 נרצה שיציג את זה כשתי ספרות ולכן נוסיף 0
+		if (minutes<10) {
+			addIntegerMinutes = "0";
+		}
+        System.out.println(correctHour + ":" + addIntegerMinutes + minutes + " " + time);
 
 	}
 }

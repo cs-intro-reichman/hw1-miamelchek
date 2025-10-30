@@ -7,7 +7,7 @@ public class FVCalc {
 		int yearsNum = Integer.parseInt(args[2]);
 		//rate/100 to make is a %
 		double futureValue = currentValue * Math.pow(1+ rate/100, yearsNum);
-		System.out.println("after " + yearsNum + " years, $" + currentValue + " saved at " + rate + "% will yield $" + (int)(futureValue ));
+		System.out.println("After " + yearsNum + " years, $" + currentValue + " saved at " + rate + "% will yield $" + (int)(futureValue ));
 
 	}
 }
