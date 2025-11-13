@@ -1,3 +1,9 @@
+/* Feedback: 
+ * Your code is very clear and easy to follow. 
+ * The practice of clean coding is very important, especially when 
+ * writing longer programs. Keep it up:)
+ */
+
 // Represents the hh:mm time format using an AM/PM format. 
 public class TimeFormat {
 	public static void main(String[] args) {
